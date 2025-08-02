@@ -1,0 +1,29 @@
+/* XPM */
+static char *f7d8ceb57af04e0accb939d484b7d4ccB6TjAZMsBYQXQZq4[] = {
+/* columns rows colors chars-per-pixel */
+"16 16 7 1 ",
+"  c #C0CBDC",
+". c #52607C",
+"X c #BD6C4A",
+"o c #8B9BB4",
+"O c #763B36",
+"+ c #3F2631",
+"@ c #262B44",
+/* pixels */
+"..@@@@@@@@@@@@..",
+"o@@@@@@@@@@@@@@o",
+"@@@oooo..oooo@@@",
+"@@o.++++++++.o@@",
+"@@o++++++++++o@@",
+"@@o++OXXXXO++o@@",
+"@@ ++XOOOOX++ @@",
+"@..++XOOOOX++..@",
+"@..++XOOOOX++..@",
+"@@o++XOOOOX++o@@",
+"@@o++XOooOX++o@@",
+"@@ ++XOooOX++ @@",
+"@..++XO++OX++..@",
+"@..++XOOOOX++..@",
+"@@o++XOOOOX++o@@",
+"@@o++XXXXXX++o@@"
+};
